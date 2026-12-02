@@ -10,7 +10,6 @@ The Accounts Payable Assistant helps AP accountants manage supplier invoice proc
 
 | Agent | Purpose |
 |-------|---------|
-| Accounts Payable Orchestration Agent | Routes requests to the appropriate AP sub-agents across invoice processing and payment operations |
 | Receivables and Payables Clearing Agent | Generates clearing proposals for open receivable and payable items |
 
 ## Mission Structure
